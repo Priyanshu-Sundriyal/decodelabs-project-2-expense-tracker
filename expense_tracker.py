@@ -1,11 +1,5 @@
 """
 Expense Tracker
-DecodeLabs Industrial Training Kit - Python Programming, Project 2
-
-Continuously reads expense amounts from the user, adds them to a running
-total using the accumulator pattern (total = total + new_expense), and
-displays the Total Spent when the user is done.
-
 Usage:
     python expense_tracker.py
 """
@@ -34,7 +28,6 @@ def read_expense(prompt: str):
             print("  Invalid input. Enter a number (e.g. 100 or 49.99), or 'done' to finish.")
             continue
 
-        # Decimal accepts strings like "NaN" and "Infinity", so reject them.
         if not amount.is_finite():
             print("  Invalid input. Enter a real number.")
             continue
