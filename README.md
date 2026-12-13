@@ -56,10 +56,3 @@ TOTAL SPENT      : ₹170.50
 ================================
 ```
 
-## Customisation
-
-Change the `CURRENCY` constant at the top of `expense_tracker.py` to use a different symbol (for example `"$"`).
-
-## Author
-
-Your Name - [GitHub](https://github.com/your-username)
